@@ -1,187 +1,187 @@
 {
-  "generatedAt": "2026-12-14T10:22:18.944886Z",
+  "generatedAt": "2026-12-15T16:20:30.543336Z",
   "windowHours": 24,
   "topN": 20,
   "items": [
     {
-      "title": "집값 띄우기·부정청약 직접 조사·수사…부동산감독원 권한은",
-      "desc": "이 대통령은 당시 연합뉴스와의 인터뷰에서 경기지사 시절 청약 가점을 높이려고 '가짜 입양'을 한 사례를 적발해 분양권 당첨을 취소한 사례를 거론하며 수사권을 갖춘 부동산감독원 신설 필요성을 강조했다. 이후...",
-      "link": "https://www.yna.co.kr/view/AKR20261214156300003?input=1195m",
-      "naver": "https://n.news.naver.com/mnews/article/001/0016498486?sid=101",
-      "host": "yna.co.kr",
-      "score": 2.7404,
-      "pubDate": "2026-12-14T08:34:00+00:00"
-    },
-    {
-      "title": "“금고는 지역금융 최후 보루…참여회원제 도입 추진”",
-      "desc": "금고 사업과 지역 봉사활동 등에 적극적으로 참여하는 회원에게 우대금리 같은 추가 혜택을 제공하는 방안을 검토 중이다. 지역의 대출 규제 완화도 필요하다. 그는 “은행과 상호금융 규제에 차이가 있어야 한다....",
-      "link": "https://www.sedaily.com/article/20126560?ref=naver",
-      "naver": "https://n.news.naver.com/mnews/article/011/0004692716?sid=101",
-      "host": "sedaily.com",
-      "score": 2.5871,
-      "pubDate": "2026-12-14T08:56:00+00:00"
-    },
-    {
-      "title": "[단독] '월급 333만원 받는데 어떻게 굴리죠?'…청년들 몰리는 곳",
-      "desc": "저축 여력이 있고 공공분양을 목표로 하는 만큼 주택청약통장에 매달 25만원을 납입하는 방안도 권유받았다. 무료 재무상담을 찾는 청년이 매달 늘어나고 있다. 대면상담을 받은 청년의 절반가량이 자산 형성과...",
-      "link": "https://www.hankyung.com/article/202612147908i",
-      "naver": "https://n.news.naver.com/mnews/article/015/0005365430?sid=101",
-      "host": "hankyung.com",
-      "score": 2.5841,
-      "pubDate": "2026-12-14T06:01:00+00:00"
-    },
-    {
-      "title": "\"빚내 집 사라할 때 아냐…5년간 100만 가구 공급\"",
-      "desc": "이 사장은 14일 출입기자단 간담회에서 수도권 부동산시장에 대해 “더 빚내서 집을 사라고 할 상황은 아직 아닌 것 같다”고 말했다. 대출 규제를 풀면 집값이 다시 오를 수 있다는 이유에서다. 그는 “주거비 부담이...",
-      "link": "https://www.hankyung.com/article/2026121493451",
-      "naver": "https://n.news.naver.com/mnews/article/015/0005365598?sid=101",
-      "host": "hankyung.com",
-      "score": 2.5578,
-      "pubDate": "2026-12-14T09:27:00+00:00"
-    },
-    {
-      "title": "경찰, 부정청약 ‘1호 집중수사’ 과제로…4개월간 특별단속",
-      "desc": "최근 사례로는 수도권 분양 아파트 53개 단지 대상으로 당첨 가능성이 높은 청약통장을 불법 매매하고, 부정 청약·당첨된 분양권을 전매한 중개인 등 118명을 검거해 공소청에 송치한 것이 있으며, 청각장애인들의...",
-      "link": "https://www.mk.co.kr/article/12233616",
-      "naver": "https://n.news.naver.com/mnews/article/009/0005777536?sid=102",
-      "host": "mk.co.kr",
-      "score": 2.4747,
-      "pubDate": "2026-12-14T05:54:00+00:00"
-    },
-    {
-      "title": "ETF 담보대출 1년새 3배 늘어",
-      "desc": "ETF 담보대출은 증권담보대출 약정을 맺고 보유한 ETF가 담보 대상인지 조회한 뒤 한도와 금리, 만기 등을 확인해 필요한 금액을 신청하는 방식이다. 예를 들어 대출 비율이 50%라면 평가액 1000만원어치 ETF를...",
-      "link": "https://www.mk.co.kr/article/12233941",
-      "naver": "https://n.news.naver.com/mnews/article/009/0005777763?sid=101",
-      "host": "mk.co.kr",
-      "score": 2.4591,
-      "pubDate": "2026-12-14T08:43:00+00:00"
-    },
-    {
-      "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
-      "desc": "전문보기: https://www.yna.co.kr/view/AKR20261214060351017 ■ LH 사장 \"더 빚내서 집살 상황 아냐…대출규제 유지 필요\" 그는 대출 규제로 국민이 겪는 불편이 있지만 대출을 확대하면 집값이 상승해 주거비 부담이...",
-      "link": "https://www.yna.co.kr/view/AKR20261214150700011?input=1195m",
-      "naver": "https://n.news.naver.com/mnews/article/001/0016498536?sid=100",
-      "host": "yna.co.kr",
-      "score": 2.3959,
-      "pubDate": "2026-12-14T09:00:00+00:00"
-    },
-    {
-      "title": "[2026 충북 결산 - 경제] 투자·수출 '역대급 성장'...골목경제는 '숙제...",
-      "desc": "아파트 분양 시장에서는 청주 가경아이파크 7·8단지가 주목받았다. 7단지는 일반공급 374가구 모집에 7만2천777건의 청약이 접수돼 194.59대 1의 경쟁률을, 8단지도 861가구 모집에 7만6천953건이 몰려 89.38대 1의 경쟁률을...",
-      "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1117555",
-      "naver": "https://www.ccdn.co.kr/news/articleView.html?idxno=1117555",
-      "host": "ccdn.co.kr",
-      "score": 2.3796,
-      "pubDate": "2026-12-14T09:36:00+00:00"
-    },
-    {
-      "title": "靑 \"부동산감독원 조속히 설치…형사처벌·세금 추징 등 수단 총동원\"",
-      "desc": "청와대는 최근 확인된 부정 청약 의심 사례 354건 등 부동산 공급 질서를 어지럽히는 행위에 대해서도 신속하게 수사해 법에 따라 엄단하겠다고 전했다. 김 대변인은 “지난 11월부터 진행 중인 ‘부동산 범죄 3차...",
-      "link": "https://www.edaily.co.kr/News/Read?newsId=03476806645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-      "naver": "https://n.news.naver.com/mnews/article/018/0006425149?sid=100",
-      "host": "edaily.co.kr",
-      "score": 2.3407,
-      "pubDate": "2026-12-14T08:09:00+00:00"
-    },
-    {
-      "title": "[아주부동산 PICK] 집값 하락에도 규제 고삐…토허제 연장 무게·부동산...",
-      "desc": "조사·수사 범위를 기존 3개에서 30개까지 확대하고 편법증여와 허위거래, 부정청약 등에 대한 감독을 강화할 방침이다. 다만 대출규제와 토허제에 이어 거래 감독까지 강화되면서 실수요자의 매수심리가 위축될 수...",
-      "link": "https://www.ajunews.com/view/20261214171134848",
-      "naver": "https://www.ajunews.com/view/20261214171134848",
-      "host": "ajunews.com",
-      "score": 2.3363,
-      "pubDate": "2026-12-14T08:32:00+00:00"
-    },
-    {
-      "title": "40억 아파트 팔고 시니어 하우징으로…노후 자산관리 달라진다",
-      "desc": "2015년 노인복지법 개정 이후 신규 노인복지주택은 분양이 아닌 임대형으로 공급된다. 청약을 받는 사업장도 있지만, 이는 분양권이 아니라 준공 후 입주 자격에 대한 보증금을 나눠 내는 방식이다. 쉽게 말해 호텔식...",
-      "link": "https://www.donga.com/news/Economy/article/all/20261214/135189430/1",
-      "naver": "https://n.news.naver.com/mnews/article/020/0003769608?sid=101",
+      "title": "코픽스 석달 연속 상승, 주담대 금리 또 오른다",
+      "desc": "코픽스 상승분은 이르면 16일부터 은행 주택담보대출과 전세자금대출 변동금리에 반영된다. 15일 기준 5대 은행(KB국민·신한·하나·우리·NH농협)의 변동형 주담대 금리는 연 4.47∼6.51%로, 9월 15일 변동형 주담대...",
+      "link": "https://www.donga.com/news/Economy/article/all/20261215/135206546/2",
+      "naver": "https://n.news.naver.com/mnews/article/020/0003770062?sid=101",
       "host": "donga.com",
-      "score": 2.3305,
-      "pubDate": "2026-12-14T06:34:00+00:00"
+      "score": 2.5718,
+      "pubDate": "2026-12-15T15:31:00+00:00"
     },
     {
-      "title": "우리은행, 대출수수료 면제·금리인하…변동금리 차주는 되레 부담",
-      "desc": "우리은행이 연말까지 가계대출 중도상환해약금을 전액 면제하고 주택담보대출(주담대)과 전세자금대출... 신용대출과 주담대, 전세대출 등이 대상이며 기금대출과 보금자리론 등 유동화대출, 집단대출은 제외된다....",
-      "link": "https://www.dongponews.net/news/articleView.html?idxno=62265",
-      "naver": "https://www.dongponews.net/news/articleView.html?idxno=62265",
-      "host": "dongponews.net",
-      "score": 2.3122,
-      "pubDate": "2026-12-14T08:20:00+00:00"
+      "title": "테슬라의 새로운 성장 동력…스페이스X의 주가 반등 분수령은?[박신영의...",
+      "desc": "다만 내년 하반기에는 인플레이션이 안정되고 시장이 2028년 Fed의 기준금리 인하 가능성을 선반영하면서... 간 금리 격차가 축소되면 일본과 대만 보험사, 한국 연기금 등이 환헤지를 확대할 수 있다고 전망했습니다....",
+      "link": "https://www.hankyung.com/article/202612162246i",
+      "naver": "https://n.news.naver.com/mnews/article/015/0005366167?sid=104",
+      "host": "hankyung.com",
+      "score": 2.3503,
+      "pubDate": "2026-12-15T15:22:00+00:00"
     },
     {
-      "title": "강남 소형 아파트도 현금 15억원…대출 규제가 높인 청약 문턱",
-      "desc": "지난해 11월 청약을 진행한 서초구 반포동 '래미안 트리니원'과 올해 4월 공급된 '오티에르 반포'의 전용 84㎡ 최저 분양가는 각각 26억3700만원, 25억1500만원이었다. 최대 대출 한도인 2억원을 제외하면 각각...",
-      "link": "https://news.tf.co.kr/read/economy/2400935.htm",
-      "naver": "https://n.news.naver.com/mnews/article/629/0000561573?sid=101",
-      "host": "news.tf.co.kr",
-      "score": 2.3082,
-      "pubDate": "2026-12-14T08:18:00+00:00"
+      "title": "“시세 절반에 서초 입성”…아트팰리스 청약에 2257명 몰렸다",
+      "desc": "15일 한국부동산원 청약홈에 따르면 이날 진행된 아트팰리스 1순위 청약에서 92가구 모집에 2257명이 신청해 평균 24.5대 1의 경쟁률로 접수를 마감했다. 주택형별로는 46㎡형의 경쟁률이 가장 높았다. 9가구 모집에...",
+      "link": "https://www.mk.co.kr/article/12235071",
+      "naver": "https://n.news.naver.com/mnews/article/009/0005778385?sid=101",
+      "host": "mk.co.kr",
+      "score": 2.2387,
+      "pubDate": "2026-12-15T13:39:00+00:00"
     },
     {
-      "title": "“빚내서 집 살 상황 아냐…집값 안정 위해 대출규제 유지해야”",
-      "desc": "이성훈 한국토지주택공사(LH) 사장이 서울 아파트값이 2주 연속 하락했지만 여전히 수도권 일부 지역의 집값... 이 사장은 “향후 몇 년간 계획하고 추진하는 물량이 거의 80만 호가 된다”며 “매입임대를 통한 비아파트...",
-      "link": "https://www.sedaily.com/article/20126570?ref=naver",
-      "naver": "https://n.news.naver.com/mnews/article/011/0004692723?sid=101",
-      "host": "sedaily.com",
-      "score": 2.3003,
-      "pubDate": "2026-12-14T09:02:00+00:00"
+      "title": "美 생산자물가 5개월만에 하락세…전월 대비 0.1% 내려",
+      "desc": "이번 지표는 미국 중앙은행(Fed)이 지난주 기준금리를 0.25%포인트 인상한 후 나왔다. Fed는 물가상승률을 목표치인 2%로 낮추기 위해 내년에도 최소 두 차례 추가 금리 인상에 나설 가능성을 시사했다. 앞서 노동부는...",
+      "link": "https://www.hankyung.com/article/202612152218i",
+      "naver": "https://n.news.naver.com/mnews/article/015/0005366162?sid=104",
+      "host": "hankyung.com",
+      "score": 2.2258,
+      "pubDate": "2026-12-15T14:25:00+00:00"
     },
     {
-      "title": "집값 하락에도 규제 고삐…토허제 연장 무게·부동산감독원 출범 속도",
-      "desc": "집값 담합과 허위거래, 부정청약은 물론 편법증여와 대출금 유용 등 복합적인 불법행위에 대한 대응력을... 부정청약 등 불법행위에 대한 조사 효율성이 높아질 것”이라며 “기존 조사체계를 얼마나 고도화할 수...",
-      "link": "https://www.ajunews.com/view/20261214155646486",
-      "naver": "https://www.ajunews.com/view/20261214155646486",
-      "host": "ajunews.com",
-      "score": 2.2662,
-      "pubDate": "2026-12-14T07:56:00+00:00"
-    },
-    {
-      "title": "LH 사장 \"더 빚내서 집 살 상황 아냐\"…대출규제 기조 유지 필요",
-      "desc": "그는 \"자금 조달에는 큰 문제가 없다\"면서도 조달 금리를 낮추고 대규모 자금 조달이 금융시장에 미칠 영향을 고려해 여러 방안을 검토하고 있다고 설명했다. 공공택지 지구 지정부터 착공까지 걸리는 기간을 기존...",
-      "link": "https://www.gokorea.kr/news/articleView.html?idxno=889245",
-      "naver": "https://www.gokorea.kr/news/articleView.html?idxno=889245",
-      "host": "gokorea.kr",
-      "score": 2.2507,
-      "pubDate": "2026-12-14T09:24:00+00:00"
-    },
-    {
-      "title": "빚투 AI·국채 찍는 美정부·카드빚 가계…연준발 ‘이자 청구서’ 닥쳤...",
-      "desc": "미국 연방준비제도(Fed·연준)의 금리 인상 ‘청구서’가 기업과 정부, 가계에 한꺼번에 날아들고 있다.... 빚이 불어난 만큼 금리 인상의 부담도 커질 수밖에 없다. 시장은 이미 반응했다. 연준의 금리 인상 다음...",
-      "link": "https://www.edaily.co.kr/News/Read?newsId=03916326645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-      "naver": "https://n.news.naver.com/mnews/article/018/0006425254?sid=101",
-      "host": "edaily.co.kr",
-      "score": 2.2221,
-      "pubDate": "2026-12-14T10:12:00+00:00"
-    },
-    {
-      "title": "지방 아파트값 8곳 내렸는데···청주 흥덕구는 50주째 올랐다",
-      "desc": "신규 분양시장에서도 이들 지역을 중심으로 두 자릿수 청약 경쟁률이 나타나면서 지방 주택시장의 회복이... 이 같은 차별화는 청약시장에서도 확인된다. 장기간 매매가격 상승세를 보인 지역에서는 신규 분양 단지가...",
-      "link": "https://www.smartbizn.com/news/articleView.html?idxno=162444",
-      "naver": "https://www.smartbizn.com/news/articleView.html?idxno=162444",
-      "host": "smartbizn.com",
-      "score": 2.2043,
-      "pubDate": "2026-12-14T08:16:00+00:00"
-    },
-    {
-      "title": "[르포] 정부가 띄운 ‘모두의 AI’… 전화 지연·오답 넘어 이용자 확보...",
-      "desc": "출산·육아 혜택 조회와 신청, 청약 자격 확인, 부동산 매물 검색 등도 지원한다. 무신사 상품 검색 외에 직방의 매물 정보와 콴다의 AI 학습 서비스 등 외부 기업의 전문 서비스도 연결했다. 카카오의 ‘톡톡박사’는...",
-      "link": "https://biz.chosun.com/it-science/ict/2026/12/14/WOEJ37UBSVCAJP67EGXJCJ7O7A/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-      "naver": "https://n.news.naver.com/mnews/article/366/0001211569?sid=105",
-      "host": "biz.chosun.com",
-      "score": 2.185,
-      "pubDate": "2026-12-14T08:06:00+00:00"
-    },
-    {
-      "title": "‘나만의 AI 비서’ 무료로 쓴다…모두의 AI, 3사 차별화 전략은?",
-      "desc": "내 집 마련을 준비하는 이용자가 청약 공고문을 올리면 공고 내용을 토대로 자격 요건에 관한 질문에 답하고, 부동산 플랫폼 ‘직방’과 연계해 매물 정보도 제공한다. 이음큐브는 지니TV를 통해서도 쓸 수 있다. 지니TV로...",
-      "link": "https://www.khan.co.kr/article/202612141747001",
-      "naver": "https://n.news.naver.com/mnews/article/032/0003488925?sid=105",
+      "title": "지난해 퇴직연금 적립금 사상 첫 ‘500조’ 돌파…노후 준비 ‘직투 시...",
+      "desc": "지난해 기준금리 인하와 서울 집값 상승 기대가 맞물리면서 정부가 수차례 대출 규제를 강화하는 등 ‘영끌’ 매수 움직임이 퇴직연금에도 영향을 미친 것이다. 퇴직연금은 빠르게 성장하고 있지만 노동시장 내...",
+      "link": "https://www.khan.co.kr/article/202612152109015",
+      "naver": "https://n.news.naver.com/mnews/article/032/0003489278?sid=101",
       "host": "khan.co.kr",
-      "score": 2.1676,
-      "pubDate": "2026-12-14T08:47:00+00:00"
+      "score": 2.1974,
+      "pubDate": "2026-12-15T12:09:00+00:00"
+    },
+    {
+      "title": "美 11월 생산자물가 전월 대비 0.1%↓…유가 하락에 숨고르기(종합)",
+      "desc": "이번 지표는 연방준비제도(Fed·연준)가 지난주 기준금리를 0.25%포인트 인상하며 물가 목표치(2%) 복귀를 위해 2027년에도 최소 두 차례의 추가 금리 인상을 시사한 후에 나왔다. 에너지 가격 하락으로 헤드라인 물가...",
+      "link": "https://www.yna.co.kr/view/AKR20261215188951072?input=1195m",
+      "naver": "https://n.news.naver.com/mnews/article/001/0016501277?sid=104",
+      "host": "yna.co.kr",
+      "score": 2.1866,
+      "pubDate": "2026-12-15T14:54:00+00:00"
+    },
+    {
+      "title": "[사설] 한은 총재 고물가 경계에도 연일 ‘국민 배당’ 띄우는 與",
+      "desc": "0%)를 웃돌 것”이라는 전망과 함께 “목표 수준에 수렴한다는 확신이 들 때까지 대응할 것”이라고 밝혀 기준금리 인상 기조를 이어가겠다는 방침도 재확인했다. 고물가·고금리가 장기화하면 취약 계층의 어려움이...",
+      "link": "https://www.sedaily.com/article/20127125?ref=naver",
+      "naver": "https://n.news.naver.com/mnews/article/011/0004693200?sid=110",
+      "host": "sedaily.com",
+      "score": 2.1043,
+      "pubDate": "2026-12-15T15:02:00+00:00"
+    },
+    {
+      "title": "평택 물류센터에 발목 잡힌 포스코이앤씨, 2000억원대 채무 떠안았는데...",
+      "desc": "시행사가 프로젝트 파이낸싱(PF) 대출을 갚지 못해 2000억원대 채무를 대신 떠안은 데다, 물류센터를 팔려고... 포스코이앤씨는 알앤알물류로부터 2021년 물류센터 공사를 수주하면서 PF대출 채무 인수와 책임 준공을...",
+      "link": "https://www.chosun.com/economy/2026/12/16/GXT5NKDIVBH4VBUOGQ6ZWWWKPA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+      "naver": "https://n.news.naver.com/mnews/article/023/0004015582?sid=101",
+      "host": "chosun.com",
+      "score": 2.0889,
+      "pubDate": "2026-12-15T15:38:00+00:00"
+    },
+    {
+      "title": "“1000만명이 쓰는 ‘국민 AI 비서’로 키우겠다”",
+      "desc": "박 대표는 “피클 출시 전 반년 정도가 가장 힘든 시기였다”며 “생활비를 악착같이 아끼고 대출을 받아 가까스로 서비스를 출시할 수 있었다”고 말했다. 고생 끝에 탄생한 피클은 일일 이용자 수 120만에 이르는 국내...",
+      "link": "https://www.donga.com/news/Economy/article/all/20261215/135206513/2",
+      "naver": "https://n.news.naver.com/mnews/article/020/0003770071?sid=101",
+      "host": "donga.com",
+      "score": 2.0742,
+      "pubDate": "2026-12-15T15:32:00+00:00"
+    },
+    {
+      "title": "마통·주담대 8%·7% 뚫나",
+      "desc": "시중은행의 마이너스통장(마통)과 주택담보대출(주담대) 금리 상단이 각각 연 8%, 7%에 육박하고 있다. 변동형 주담대 금리 기준인 코픽스(COFIX·자금조달비용지수)도 2년 11개월 만에 최고치를 기록했다. ‘빚투족’...",
+      "link": "https://www.kmib.co.kr/article/20261215501933",
+      "naver": "https://n.news.naver.com/mnews/article/005/0001891488?sid=101",
+      "host": "kmib.co.kr",
+      "score": 2.0385,
+      "pubDate": "2026-12-15T15:17:00+00:00"
+    },
+    {
+      "title": "용인 SK하이닉스 바로 앞 '라온프라이빗 파크원' 오늘 1순위…84㎡ 5.55억...",
+      "desc": "1순위 청약을 16일 실시한다. 단지는 산단 D2블록에 지하 2층~지상 20층 7개 동, 전용 59·84㎡ 564가구 규모다. 14~15일 특별공급에서는 544가구 가운데 108건, 20% 가까이 소진함에 따라 1순위 청약 물량은 456가구로 줄었다....",
+      "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317793",
+      "naver": "https://www.straightnews.co.kr/news/articleView.html?idxno=317793",
+      "host": "straightnews.co.kr",
+      "score": 2.0345,
+      "pubDate": "2026-12-15T15:56:00+00:00"
+    },
+    {
+      "title": "서초 롯데캐슬 아트팰리스 1순위 청약 경쟁률 24.5대 1",
+      "desc": "1순위 청약에서 두 자릿수 경쟁률을 기록했다. 15일 한국부동산원 청약홈에 따르면 이날 진행된 아트팰리스 1순위 청약에서 92가구 모집에 2천257명이 신청해 경쟁률 24.5대 1로 접수가 마감됐다. 주택형별...",
+      "link": "https://www.yna.co.kr/view/AKR20261215183000003?input=1195m",
+      "naver": "https://n.news.naver.com/mnews/article/001/0016501231?sid=101",
+      "host": "yna.co.kr",
+      "score": 2.0341,
+      "pubDate": "2026-12-15T11:20:00+00:00"
+    },
+    {
+      "title": "[조민근의 경제를 묻다] “반도체 잭팟, 왜 현 세대만 나눠 쓰려 하나”",
+      "desc": "배당, 금리 고통 키우고 떡 하나 주는 꼴 빚 갚고, 개혁 비용 대는 게 후세대와 나누는 길 이례적 경제... 재정이 물가를 자극해 금리가 오르면 가계와 기업의 이자 부담이 커지고 투자가 위축되는 ‘구축 효과’가 나타날...",
+      "link": "https://www.joongang.co.kr/article/25487880",
+      "naver": "https://n.news.naver.com/mnews/article/025/0003572821?sid=110",
+      "host": "joongang.co.kr",
+      "score": 2.0316,
+      "pubDate": "2026-12-15T15:14:00+00:00"
+    },
+    {
+      "title": "NH농협캐피탈, 금리인하요구권 비대면 신청 개선",
+      "desc": "NH농협캐피탈은 고객이 영업점을 방문하지 않고도 금리인하요구권을 쉽게 행사할 수 있도록 비대면 신청 절차를 개선했다. 금리인하요구권은 대출을 받은 뒤 취업·승진이나 소득 증가 등으로 신용상태가 개선된 고객이...",
+      "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56010",
+      "naver": "https://www.koreareport.co.kr/news/articleView.html?idxno=56010",
+      "host": "koreareport.co.kr",
+      "score": 2.0088,
+      "pubDate": "2026-12-15T15:04:00+00:00"
+    },
+    {
+      "title": "집 사려는데 대출 어렵자…퇴직연금서 찾은 돈 첫 2조",
+      "desc": "아파트 매매가격이 오르는 가운데 대출 문턱이 높아지자, 내 집 마련 자금을 보태기 위해 노후 자금까지 동원한 직장인이 크게 늘어난 것으로 풀이된다. 15일 국가데이터처가 발표한 ‘2025년 퇴직연금통계’에...",
+      "link": "https://www.joongang.co.kr/article/25487860",
+      "naver": "https://n.news.naver.com/mnews/article/025/0003572801?sid=101",
+      "host": "joongang.co.kr",
+      "score": 2.0066,
+      "pubDate": "2026-12-15T15:03:00+00:00"
+    },
+    {
+      "title": "美 11월 생산자물가 전월比 0.1% 하락…근원 물가는 상승세 지속",
+      "desc": "7% 상승해 지속적인 물가 상승 압력을 나타냈다”고 전했다. 미 연방준비제도(Fed)는 지난 9일 기준금리를 기존 3.75~4.00%에서 4.00~4.25%로 인상하면서 내년 두 차례 추가 인상을 시사했다.",
+      "link": "https://www.sedaily.com/article/20127161?ref=naver",
+      "naver": "https://n.news.naver.com/mnews/article/011/0004693195?sid=104",
+      "host": "sedaily.com",
+      "score": 1.9865,
+      "pubDate": "2026-12-15T14:05:00+00:00"
+    },
+    {
+      "title": "TIGER·KODEX 미국S&P500 거래 65% 급증",
+      "desc": "미국의 추가 금리 인상 우려와 주요 20개국(G20) 정상회의에서의 인공지능(AI) 규제 논의 가능성... ◇금리·채권 관련 상품 거래 흐름 엇갈려 12위 KODEX CD금리액티브(합성)와 24위 KODEX 머니마켓액티브의...",
+      "link": "http://www.kjdaily.com/article.php?aid=1797348448695488276",
+      "naver": "http://www.kjdaily.com/article.php?aid=1797348448695488276",
+      "host": "kjdaily.com",
+      "score": 1.9742,
+      "pubDate": "2026-12-15T15:32:00+00:00"
+    },
+    {
+      "title": "RISE 200선물인버스2X 6.78%↑…SK하이닉스 인버스 ETF도 강세",
+      "desc": "미국의 추가 금리 인상 우려와 인공지능(AI) 규제 논의 가능성 등이 투자심리를 위축시켰다. 뉴욕증시 마감 후 실적을 발표한 오라클은 시장 예상을 웃도는 분기 매출을 기록했다. 그러나 대규모...",
+      "link": "http://www.kjdaily.com/article.php?aid=1797348469695490276",
+      "naver": "http://www.kjdaily.com/article.php?aid=1797348469695490276",
+      "host": "kjdaily.com",
+      "score": 1.9694,
+      "pubDate": "2026-12-15T15:30:00+00:00"
+    },
+    {
+      "title": "양재 주거복지 페스타 16일 개최…청년 임대·전세사기 상담 한곳에",
+      "desc": "국토부는 행사장 방문자를 대상으로 별도 입주 물량을 배정하거나 청약 신청을 한꺼번에 받는다고 발표하지 않았다. 실제 신청 개시일과 자격 기준은 상담 뒤 해당 기관의 입주자 모집 공고를 따로 확인해야 한다....",
+      "link": "https://www.jemin.com/news/articleView.html?idxno=852089",
+      "naver": "https://www.jemin.com/news/articleView.html?idxno=852089",
+      "host": "jemin.com",
+      "score": 1.9554,
+      "pubDate": "2026-12-15T10:08:00+00:00"
+    },
+    {
+      "title": "내일부터 주담대 변동금리 또 오른다···코픽스 2년 11개월만 최고",
+      "desc": "KB국민은행은 주담대 신규 취급액 코픽스 기준 변동금리(6개월)를 연 4.85∼6.25%에서 4.97∼6.37%로, 같은 기준의 전세자금대출 금리를 연 4.77∼6.17%에서 4.89∼6.29%로 높인다. 우리은행도 주담대 신규 취급액 코픽스...",
+      "link": "https://www.khan.co.kr/article/202612151709011",
+      "naver": "https://n.news.naver.com/mnews/article/032/0003489195?sid=101",
+      "host": "khan.co.kr",
+      "score": 1.9554,
+      "pubDate": "2026-12-15T08:09:00+00:00"
     }
   ]
 }
